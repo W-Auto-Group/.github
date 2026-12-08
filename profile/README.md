@@ -1,6 +1,6 @@
 ## W Auto Group
 
-Redefine luxury garage services in SoCal.
+Redefine luxury auto services in SoCal.
 
 🌐 [wauto.group](https://wauto.group)
 
